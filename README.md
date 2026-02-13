@@ -4,6 +4,7 @@ A simple and modern Weather Web App that allows users to check real-time weather
 The app displays temperature, humidity, wind speed, and weather conditions with dynamic icons.
 
 🚀 FEATURES
+
 🔍 Search weather by city name
 🌡️ Real-time temperature display (°C)
 💧 Humidity information
