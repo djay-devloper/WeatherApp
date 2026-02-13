@@ -34,11 +34,17 @@ OpenWeatherMap API – Weather Data
 📂 Project Structure
 
 weather-app/
+
 │
+
 ├── index.html      # Main HTML file
+
 ├── style.css       # Styling file
+
 ├── script.js       # JavaScript logic
+
 ├── images/         # Weather icons & UI images
+
 └── README.md       # Project documentation
 
 
