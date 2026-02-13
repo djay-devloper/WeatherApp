@@ -12,7 +12,7 @@ body{
     max-width: 470px; /*Limits max width on large screens*/
     background: linear-gradient(135deg, #00feba, #5b548a);
     color: #fff;
-    margin: 100px auto 0;
+    margin: 100px auto 0;  /*Shorthand for top left-right bottom*/
     border-radius: 20px;
     padding: 40px 35px;
     text-align: center;
@@ -82,7 +82,7 @@ margin-top: 50px;
     margin-top: -6px;
 }
 .weather{
-    display: none;  /*when city added then whole screen opened otherwise only searchbar*/
+    display: none;  /*Weather section hidden untill the city added, then whole screen opened otherwise only searchbar*/
 }
 .error{
     text-align: left;
